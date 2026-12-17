@@ -1,0 +1,24 @@
+{
+    "version": "4.2.7",
+    "description": "WrkSafe (unsigned Windows preview) enterprise AI workspace",
+    "homepage": "https://wrksafe.com/",
+    "license": "Proprietary",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Innovius-ai/wrksafe-releases/releases/download/v4.2.7/WrkSafe-4.2.7-windows-x64-unsigned-preview-portable.exe#/WrkSafe.exe",
+            "hash": "2a7c7a5b31134aa22ca297ee2e822e78159678b948c3f7eed426335422812874"
+        }
+    },
+    "bin": [
+        [
+            "WrkSafe.exe",
+            "wrksafe-preview"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "WrkSafe.exe",
+            "WrkSafe (unsigned Windows preview)"
+        ]
+    ]
+}
